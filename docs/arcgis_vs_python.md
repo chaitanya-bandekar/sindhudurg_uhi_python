@@ -1,6 +1,6 @@
 # How this version corrects the earlier ArcGIS analysis
 
-Re-run from the original USGS Collection-2 files with `uhi_pipeline.py`. Grid: 30 m UTM 43N, clipped to `Sindhudurga_District.shp`.
+Re-run from the original USGS Collection-2 files with the notebook, `notebooks/Sindhudurg_UHI_Python.ipynb`. Grid: 30 m UTM 43N, clipped to `Sindhudurga_District.shp`.
 Masked with QA_PIXEL: fill, cloud, dilated cloud, cirrus, shadow and water removed.
 
 ## Scenes actually used

@@ -35,9 +35,26 @@ NDVI rose overall, but much of this greening reflects the expansion of commercia
 | 2020 | Landsat 8 OLI/TIRS, L2SP, 147/049 | 20 Mar 2020 | Earliest in season; shown for context, not used in the trend |
 | 2026 | Landsat 9 OLI-2/TIRS-2, L2SP, 147/049 | 14 Apr 2026 | |
 | 2026 (check) | Landsat 8, L2SP, 147/049 | 22 Apr 2026 | Used only for the seasonal check |
-| DEM | SRTM 1-arcsecond (4 tiles) | — | |
+| DEM | SRTM 1-arcsecond (4 tiles) | - | |
 
 The raw imagery is not included because it is too large for GitHub. It is free from [USGS EarthExplorer](https://earthexplorer.usgs.gov/) using the scene dates above.
+
+## Data layout
+
+Step 1 of the notebook reads from `../data` and writes to `../outputs`, relative to the `notebooks` folder. Jupyter starts in that folder by default. Place the downloaded files like this:
+
+```
+data/
+├── Landsat/
+│   ├── 2010/Extracted/     Landsat 7 Collection-2 Level-2 files (LE07_L2SP_147049_20100402_...)
+│   ├── 2020/Extracted/     Landsat 8 Collection-2 Level-2 files (LC08_L2SP_147049_20200320_...)
+│   ├── 2026/LC09/          Landsat 9 Collection-2 Level-2 files (LC09_L2SP_147049_20260414_...)
+│   └── DEM/                SRTM 1-arcsecond tiles
+└── Sindhudurga/
+    └── Sindhudurga_District.shp   District boundary (with its sidecar files)
+```
+
+The `outputs` folder is created automatically when Step 1 runs.
 
 ## Method
 
@@ -71,7 +88,7 @@ environment.yml                          Python packages
 
 1. In ArcGIS Pro: Package Manager → clone `arcgispro-py3` → activate it → add **rasterio** and **geopandas**. Or use any Python 3.11+ environment with `environment.yml`.
 2. Download the scenes listed above.
-3. Open the notebook, edit the paths in **Step 1**, and run the steps in order. Step 11 (adding layers to a map) needs ArcGIS Pro; everything else is plain Python.
+3. Put the files in the `data` folder (see [Data layout](#data-layout)). Open the notebook and run the steps in order. Step 1 already points to the right folders, so you don't need to edit paths. Step 11 (adding layers to a map) needs ArcGIS Pro; everything else is plain Python.
 
 ## Author
 
