@@ -1,0 +1,27 @@
+{
+  "source": "Values printed by notebooks/Sindhudurg_UHI_Python.ipynb (Steps 3-10) and reported in README.md",
+  "study_area_km2_polygon": 5105.2,
+  "clear_land_percent": {"2010": 72.7, "2020": 97.4, "2026": 97.3},
+  "lst_mean_c": {"2010": 41.45, "2020": 40.50, "2026": 43.05},
+  "ndvi_mean": {"2010": 0.442, "2020": 0.539, "2026": 0.541},
+  "ndbi_mean": {"2010": 0.025, "2020": -0.036, "2026": -0.051},
+  "change_2010_2026": {
+    "lst_c": 2.08,
+    "ndvi": 0.090,
+    "ndbi": -0.064
+  },
+  "ndvi_change": {"2010_2020": 0.087, "2020_2026": 0.005},
+  "seasonal_check_22apr_minus_14apr_c": 0.08,
+  "random_forest_2026": {
+    "predictors": ["NDVI", "NDBI", "DEM"],
+    "test_r2": 0.72,
+    "test_rmse_c": 2.99,
+    "importance_percent": {"NDBI": 68.6, "NDVI": 19.9, "DEM": 11.5},
+    "corr_ndvi_ndbi": -0.92
+  },
+  "hotspots_2026": {
+    "threshold_c": 48.78,
+    "area_km2": 826.4,
+    "percent_clear_land": 16.6
+  }
+}

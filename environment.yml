@@ -4,9 +4,9 @@ channels:
 dependencies:
   - python>=3.11
   - numpy
-  - rasterio
-  - geopandas
+  - rasterio=1.4.3
+  - geopandas=1.1.3
   - pyproj
-  - scikit-learn
+  - scikit-learn=1.6.1
   - matplotlib
   - jupyterlab
